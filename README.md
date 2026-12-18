@@ -6,7 +6,7 @@ I’m interested in combining multimodal neuroimaging, neuropsychological assess
 
 Outside of research I enjoy dancing, swimming, roller-skating, crafting, mom-ing, and generally trying out anything that interests me! I’m passionate about intersectional feminism, sustainability, and diversity and equity in academia. I believe open, FAIR and cross-cultural research in neuroscience is the only way we can achieve an accurate understanding of the brain.
 
-You can find my publications on [Google Scholar](https://scholar.google.com/citations?hl=de&tzom=-120&user=UlyJsxkAAAAJ&authuser=1, "Google Scholar"), I'm also active on [Twitter](https://twitter.com/licataae "Twitter") & [LinkedIn](https://www.linkedin.com/in/abigail-licata-456929103 "LinkedIn"). Otherwise, check out my github page [here](https://licataae.github.io/abigail-licata/).
+You can find my publications on [Google Scholar](https://scholar.google.com/citations?hl=de&tzom=-120&user=UlyJsxkAAAAJ&authuser=1, "Google Scholar"), I'm also somewhat active on [BlueSky](https://bsky.app/profile/licataae.bsky.social) & [LinkedIn](https://www.linkedin.com/in/abigail-licata-456929103 "LinkedIn"). Otherwise, check out my github page [here](https://licataae.github.io/abigail-licata/).
 
 <table>
   <tr>
